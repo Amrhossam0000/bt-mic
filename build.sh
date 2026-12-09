@@ -14,9 +14,9 @@ PLATFORM_JAR="${PLATFORM_JAR:-$SDK/android-34/android.jar}"
 
 OUT=build
 APK_NAME=bt-mic.apk
-KEYSTORE=keystore/bt-mic.jks
-KS_PASS=btmic2026
-KS_ALIAS=btmic
+KEYSTORE="${KEYSTORE:-keystore/bt-mic.jks}"
+KS_PASS="${KS_PASS:?set KS_PASS to your keystore password}"
+KS_ALIAS="${KS_ALIAS:-btmic}"
 
 rm -rf "$OUT"
 mkdir -p "$OUT/compiled" "$OUT/gen" "$OUT/classes" "$OUT/dex"
