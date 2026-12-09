@@ -52,7 +52,7 @@ That compiles the resources with `aapt2`, compiles the Java, converts it to dex
 with `d8`, zips, aligns and signs the APK, and leaves it at `build/bt-mic.apk`.
 
 The first run creates a self-signed signing key in `keystore/bt-mic.jks`
-(password `btmic2026`). Keep that file if you want later versions to install
+(you pick the password; export KS_PASS before building). Keep that file if you want later versions to install
 over the old one; a different key means uninstalling first.
 
 ## Files
